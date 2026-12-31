@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" fill="none">
+  <rect x="0.5" y="0.5" width="959" height="319" fill="#0F1012" stroke="#2B2C30" stroke-width="1"/>
+
+  <!-- Primary grid lines -->
+  <line x1="672" y1="0" x2="672" y2="196" stroke="#2B2C30" stroke-width="1"/>
+  <line x1="0" y1="196" x2="960" y2="196" stroke="#2B2C30" stroke-width="1"/>
+  <line x1="0" y1="264" x2="960" y2="264" stroke="#2B2C30" stroke-width="1"/>
+
+  <!-- Top left: monumental neo-grotesk wordmark -->
+  <text x="44" y="114" fill="#F0EFEA" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="88" font-weight="700" letter-spacing="-4">withrum</text>
+  <rect x="44" y="136" width="34" height="4" fill="#E03E3E"/>
+  <text x="44" y="166" fill="#A0A09A" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="16" font-weight="400" letter-spacing="-0.1">Rust, Tauri 2, TypeScript, Linux</text>
+
+  <!-- Top right: Swiss geometric composition -->
+  <g transform="translate(756, 36)">
+    <rect x="0" y="0" width="124" height="124" fill="#17181C" stroke="#2B2C30" stroke-width="1"/>
+    <polygon points="0,124 124,0 124,124" fill="#E03E3E"/>
+    <rect x="0" y="0" width="62" height="62" fill="#F0EFEA"/>
+    <line x1="0" y1="0" x2="124" y2="124" stroke="#0F1012" stroke-width="1"/>
+  </g>
+
+  <!-- Middle row: crisp rectangular language bar + 4-column data grid -->
+  <g transform="translate(44, 214)">
+    <!-- Total width = 872: Rust 55.7%=486, TS 38.4%=335, CSS 4.4%=38, Other 1.5%=13 -->
+    <rect x="0" y="0" width="486" height="8" fill="#E03E3E"/>
+    <rect x="486" y="0" width="335" height="8" fill="#F0EFEA"/>
+    <rect x="821" y="0" width="38" height="8" fill="#8C8C86"/>
+    <rect x="859" y="0" width="13" height="8" fill="#46474C"/>
+
+    <g font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="13.5">
+      <rect x="0" y="21" width="8" height="8" fill="#E03E3E"/>
+      <text x="16" y="30" fill="#F0EFEA" font-weight="600">Rust</text>
+      <text x="58" y="30" fill="#9A9A94">55.7%</text>
+
+      <rect x="196" y="21" width="8" height="8" fill="#F0EFEA"/>
+      <text x="212" y="30" fill="#F0EFEA" font-weight="600">TypeScript</text>
+      <text x="296" y="30" fill="#9A9A94">38.4%</text>
+
+      <rect x="434" y="21" width="8" height="8" fill="#8C8C86"/>
+      <text x="450" y="30" fill="#F0EFEA" font-weight="600">CSS</text>
+      <text x="486" y="30" fill="#9A9A94">4.4%</text>
+
+      <rect x="614" y="21" width="8" height="8" fill="#46474C"/>
+      <text x="630" y="30" fill="#F0EFEA" font-weight="600">Other</text>
+      <text x="676" y="30" fill="#9A9A94">1.5%</text>
+
+      <text x="872" y="30" text-anchor="end" fill="#9A9A94">1.92 MB</text>
+    </g>
+  </g>
+
+  <!-- Bottom row: flat typographic stack index (no bordered pills) -->
+  <text x="44" y="297" fill="#D5D4CE" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.1">
+    Tauri 2   /   React 18   /   Vite   /   Tailwind   /   Zustand   /   sing-box   /   Xray-core   /   tun2proxy   /   Docker   /   Git
+  </text>
+</svg>
