@@ -8,26 +8,26 @@
 
   <!-- Top left: monumental neo-grotesk wordmark -->
   <text x="44" y="114" fill="#111111" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="88" font-weight="700" letter-spacing="-4">withrum</text>
-  <rect x="44" y="136" width="34" height="4" fill="#D92B2B"/>
+  <rect x="44" y="136" width="34" height="4" fill="#1D4ED8"/>
   <text x="44" y="166" fill="#52524E" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="16" font-weight="400" letter-spacing="-0.1">Rust, Tauri 2, TypeScript, Linux</text>
 
   <!-- Top right: Swiss geometric composition -->
   <g transform="translate(756, 36)">
     <rect x="0" y="0" width="124" height="124" fill="#EAE9E3" stroke="#D2D0C8" stroke-width="1"/>
-    <polygon points="0,124 124,0 124,124" fill="#D92B2B"/>
+    <polygon points="0,124 124,0 124,124" fill="#1D4ED8"/>
     <rect x="0" y="0" width="62" height="62" fill="#111111"/>
     <line x1="0" y1="0" x2="124" y2="124" stroke="#F5F4F0" stroke-width="1"/>
   </g>
 
   <!-- Middle row: crisp rectangular language bar + 4-column data grid -->
   <g transform="translate(44, 214)">
-    <rect x="0" y="0" width="486" height="8" fill="#D92B2B"/>
+    <rect x="0" y="0" width="486" height="8" fill="#1D4ED8"/>
     <rect x="486" y="0" width="335" height="8" fill="#111111"/>
     <rect x="821" y="0" width="38" height="8" fill="#787872"/>
     <rect x="859" y="0" width="13" height="8" fill="#BDBCB4"/>
 
     <g font-family="'Inter','Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif" font-size="13.5">
-      <rect x="0" y="21" width="8" height="8" fill="#D92B2B"/>
+      <rect x="0" y="21" width="8" height="8" fill="#1D4ED8"/>
       <text x="16" y="30" fill="#111111" font-weight="600">Rust</text>
       <text x="58" y="30" fill="#5A5A55">55.7%</text>
 
