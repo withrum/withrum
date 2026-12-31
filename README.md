@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="withrum" width="100%" />
+<img src="./assets/profile.svg" alt="withrum" width="100%" />
 
 ## [Prism](https://github.com/withrum/Prism)
 
@@ -43,11 +43,3 @@ Fast Linux system info card in Rust. Direct `/proc` and `/sys` parsing with LTO 
 | :--- | :---: | :---: | :---: | :---: |
 | **`cardfetch`** | `~404 KiB` | `0.68 ms` | `0.62 ms` | `~21x faster` |
 | `fastfetch` | `~1.87 MiB` | `14.20 ms` | `13.49 ms` | `baseline` |
-
----
-
-## Stack
-
-<img src="./assets/stack.svg" alt="Language distribution" width="100%" />
-
-Rust · Tauri 2 · TypeScript · React 18 · Vite · Tailwind CSS · Zustand · `sing-box` · `Xray-core` · `tun2proxy` · Docker · Linux
