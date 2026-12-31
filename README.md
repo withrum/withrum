@@ -5,9 +5,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution grid snake" src="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake-dark.svg?v=swiss" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake.svg?v=swiss" />
+  <img alt="Contribution grid snake" src="https://raw.githubusercontent.com/withrum/withrum/output/github-contribution-grid-snake-dark.svg?v=swiss" width="100%" />
 </picture>
 
 <p align="left">
