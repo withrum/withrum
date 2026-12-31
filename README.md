@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
-  <img src="./assets/profile-dark.svg" alt="withrum" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark-ny.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light-ny.svg" />
+  <img src="./assets/profile-dark-ny.svg" alt="withrum" width="100%" />
 </picture>
 
 <picture>
