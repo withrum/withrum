@@ -1,82 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F1C"/>
-      <stop offset="100%" stop-color="#141129"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C15"/>
+      <stop offset="100%" stop-color="#120F24"/>
     </linearGradient>
-    <linearGradient id="border" x1="0" y1="0" x2="960" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.45"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="960" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
     </linearGradient>
-    <clipPath id="barClip">
-      <rect x="36" y="54" width="888" height="14" rx="7"/>
+    <clipPath id="bar">
+      <rect x="36" y="34" width="888" height="12" rx="6"/>
     </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="958" height="194" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="110.5" rx="12" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.1"/>
 
-  <!-- Header line -->
-  <text x="36" y="36" xml:space="preserve" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5"><tspan fill="#60A5FA" font-weight="600">languages</tspan><tspan fill="#64748B">&#160;—&#160;public repos (</tspan><tspan fill="#C4B5FD">Prism</tspan><tspan fill="#64748B">&#160;+&#160;</tspan><tspan fill="#93C5FD">cardfetch</tspan><tspan fill="#64748B">)</tspan></text>
-  <text x="924" y="36" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#64748B">1.92 MB source</text>
-
-  <!-- Stacked bar (width = 888px: Rust 55.7%=495, TS 38.4%=341, CSS 4.4%=39, Other 1.5%=13) -->
-  <rect x="36" y="54" width="888" height="14" rx="7" fill="#182038"/>
-  <g clip-path="url(#barClip)">
-    <rect x="36" y="54" width="495" height="14" fill="#8B5CF6"/>
-    <rect x="531" y="54" width="341" height="14" fill="#3B82F6"/>
-    <rect x="872" y="54" width="39" height="14" fill="#38BDF8"/>
-    <rect x="911" y="54" width="13" height="14" fill="#C084FC"/>
+  <g clip-path="url(#bar)">
+    <rect x="36" y="34" width="888" height="12" fill="#182038"/>
+    <rect x="36" y="34" width="495" height="12" fill="#8B5CF6"/>
+    <rect x="531" y="34" width="341" height="12" fill="#3B82F6"/>
+    <rect x="872" y="34" width="39" height="12" fill="#38BDF8"/>
+    <rect x="911" y="34" width="13" height="12" fill="#C084FC"/>
   </g>
 
-  <!-- Legend -->
-  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13">
-    <circle cx="44" cy="96" r="5" fill="#8B5CF6"/>
-    <text x="58" y="100" fill="#E2E8F0" font-weight="600">Rust</text>
-    <text x="102" y="100" fill="#94A3B8">55.7%</text>
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5">
+    <circle cx="43" cy="76" r="4.5" fill="#8B5CF6"/>
+    <text x="56" y="80" fill="#E8ECF8" font-weight="600">Rust</text>
+    <text x="98" y="80" fill="#94A3C4">55.7%</text>
 
-    <circle cx="206" cy="96" r="5" fill="#3B82F6"/>
-    <text x="220" y="100" fill="#E2E8F0" font-weight="600">TypeScript</text>
-    <text x="312" y="100" fill="#94A3B8">38.4%</text>
+    <circle cx="198" cy="76" r="4.5" fill="#3B82F6"/>
+    <text x="211" y="80" fill="#E8ECF8" font-weight="600">TypeScript</text>
+    <text x="302" y="80" fill="#94A3C4">38.4%</text>
 
-    <circle cx="416" cy="96" r="5" fill="#38BDF8"/>
-    <text x="430" y="100" fill="#E2E8F0" font-weight="600">CSS</text>
-    <text x="466" y="100" fill="#94A3B8">4.4%</text>
+    <circle cx="404" cy="76" r="4.5" fill="#38BDF8"/>
+    <text x="417" y="80" fill="#E8ECF8" font-weight="600">CSS</text>
+    <text x="451" y="80" fill="#94A3C4">4.4%</text>
 
-    <circle cx="566" cy="96" r="5" fill="#C084FC"/>
-    <text x="580" y="100" fill="#E2E8F0" font-weight="600">Shell · PowerShell · JS · Py · Docker</text>
-    <text x="878" y="100" fill="#94A3B8">1.5%</text>
-  </g>
+    <circle cx="542" cy="76" r="4.5" fill="#C084FC"/>
+    <text x="555" y="80" fill="#E8ECF8" font-weight="600">Other</text>
+    <text x="606" y="80" fill="#94A3C4">1.5%</text>
 
-  <!-- Divider -->
-  <line x1="36" y1="120" x2="924" y2="120" stroke="#222A48" stroke-width="1"/>
-
-  <!-- Tooling pills row -->
-  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="500" transform="translate(36, 138)">
-    <rect x="0" y="0" width="84" height="28" rx="7" fill="#171E38" stroke="#6366F1" stroke-opacity="0.45"/>
-    <text x="42" y="18" text-anchor="middle" fill="#C7D2FE">Tauri 2</text>
-
-    <rect x="94" y="0" width="84" height="28" rx="7" fill="#14203C" stroke="#3B82F6" stroke-opacity="0.45"/>
-    <text x="136" y="18" text-anchor="middle" fill="#93C5FD">React 18</text>
-
-    <rect x="188" y="0" width="66" height="28" rx="7" fill="#1B193B" stroke="#8B5CF6" stroke-opacity="0.45"/>
-    <text x="221" y="18" text-anchor="middle" fill="#DDD6FE">Vite</text>
-
-    <rect x="264" y="0" width="96" height="28" rx="7" fill="#11223A" stroke="#38BDF8" stroke-opacity="0.45"/>
-    <text x="312" y="18" text-anchor="middle" fill="#BAE6FD">Tailwind</text>
-
-    <rect x="370" y="0" width="88" height="28" rx="7" fill="#1C183A" stroke="#A78BFA" stroke-opacity="0.45"/>
-    <text x="414" y="18" text-anchor="middle" fill="#DDD6FE">Zustand</text>
-
-    <rect x="468" y="0" width="94" height="28" rx="7" fill="#151D36" stroke="#60A5FA" stroke-opacity="0.4"/>
-    <text x="515" y="18" text-anchor="middle" fill="#BFDBFE">sing-box</text>
-
-    <rect x="572" y="0" width="102" height="28" rx="7" fill="#1D173A" stroke="#C084FC" stroke-opacity="0.4"/>
-    <text x="623" y="18" text-anchor="middle" fill="#E9D5FF">Xray-core</text>
-
-    <rect x="684" y="0" width="100" height="28" rx="7" fill="#14203B" stroke="#3B82F6" stroke-opacity="0.4"/>
-    <text x="734" y="18" text-anchor="middle" fill="#93C5FD">tun2proxy</text>
-
-    <rect x="794" y="0" width="94" height="28" rx="7" fill="#122136" stroke="#38BDF8" stroke-opacity="0.4"/>
-    <text x="841" y="18" text-anchor="middle" fill="#BAE6FD">Docker</text>
+    <text x="924" y="80" text-anchor="end" fill="#94A3C4" font-size="13">1.92 MB</text>
   </g>
 </svg>
